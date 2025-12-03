@@ -1,0 +1,18 @@
+INPUT: g, x0, tolerance, max_iterations
+OUTPUT: Root approximation
+
+1. x_old = x0
+2. FOR iteration = 1 TO max_iterations
+       x_new = g(x_old)
+       error = |x_new - x_old|
+       
+       PRINT iteration, x_old, x_new, error
+       
+       IF error < tolerance THEN
+           BREAK
+       END IF
+       
+       x_old = x_new
+   END FOR
+   
+3. RETURN x_old
